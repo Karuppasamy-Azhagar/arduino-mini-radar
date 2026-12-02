@@ -1,0 +1,9 @@
+Arduino UNO R3
+HC-SR04 ultrasonic distance sensor
+SG90-compatible micro servo (or compatible 180-degree servo)
+USB cable for Arduino UNO
+Jumper wires
+Breadboard (optional)
+Computer with Arduino IDE
+Computer with Processing 4
+Optional: separate regulated 5V servo supply if required by the servo/current draw
