@@ -65,7 +65,7 @@ The supplied README describes the recreated pin arrangement in the source. Verif
 
 ## Project Author
 
-Karuppasamy Azhagar — Second-Year Electronics and Communication Engineering student.
+Karuppasamy Azhagar — Electronics and Communication Engineering graduate.
 
 
 ## Circuit Diagram
