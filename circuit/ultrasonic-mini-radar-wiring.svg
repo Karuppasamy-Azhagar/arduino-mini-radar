@@ -36,11 +36,11 @@
 <!-- wires -->
 <path class="blue" d="M420 430 H520 V532 H590"/>
 <path class="green" d="M420 470 H500 V485 H590"/>
-<path class="black" d="M420 510 H480 V585 H590"/>
-<path class="red" d="M420 550 H460 V585 H590"/>
+<path class="black" d="M420 510 H460 V585 H590"/>
+<path class="red" d="M420 550 H480 V620 H590"/>
 <path class="blue" d="M1010 438 H1110 V430 H1190"/>
 <path class="red" d="M1010 485 H1140 V510 H1190"/>
-<path class="black" d="M1010 585 H1160 V550 H1190"/>
+<path class="black" d="M1010 620 H1160 V550 H1190"/>
 <text class="wlabel" x="470" y="420">ECHO → D11</text>
 <text class="wlabel" x="470" y="475">TRIG → D10</text>
 <text class="wlabel" x="470" y="560">VCC → 5V</text>
