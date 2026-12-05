@@ -66,3 +66,12 @@ The supplied README describes the recreated pin arrangement in the source. Verif
 ## Project Author
 
 Karuppasamy Azhagar — Second-Year Electronics and Communication Engineering student.
+
+
+## Circuit Diagram
+
+The source-checked wiring schematic is available here:
+
+![Ultrasonic Mini Radar wiring schematic](circuit/ultrasonic-mini-radar-wiring.svg)
+
+[Open the SVG circuit diagram](circuit/ultrasonic-mini-radar-wiring.svg)
