@@ -75,3 +75,9 @@ The source-checked wiring schematic is available here:
 ![Ultrasonic Mini Radar wiring schematic](circuit/ultrasonic-mini-radar-wiring.svg)
 
 [Open the SVG circuit diagram](circuit/ultrasonic-mini-radar-wiring.svg)
+
+## Real-Time Working Images
+
+![Ultrasonic mini radar project photo](WhatsApp%20Image%202026-12-04%20at%2011.11.46%20PM.jpeg)
+
+[Watch the project demonstration video](WhatsApp%20Video%202026-12-04%20at%2011.11.44%20PM.mp4)
