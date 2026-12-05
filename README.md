@@ -65,19 +65,19 @@ The supplied README describes the recreated pin arrangement in the source. Verif
 
 ## Project Author
 
-Karuppasamy Azhagar — Electronics and Communication Engineering graduate.
+Karuppasamy Azhagar — Second-Year B.E. Electronics and Communication Engineering Student.
 
 
 ## Circuit Diagram
 
 The source-checked wiring schematic is available here:
 
-![Ultrasonic Mini Radar wiring schematic](circuit/ultrasonic-mini-radar-wiring.svg)
+![Ultrasonic Mini Radar circuit diagram](CIRCUIT%20DIAGRAM.png)
 
-[Open the SVG circuit diagram](circuit/ultrasonic-mini-radar-wiring.svg)
+[Open the circuit diagram PNG](CIRCUIT%20DIAGRAM.png)
 
 ## Real-Time Working Images
 
-![Ultrasonic mini radar project photo](WhatsApp%20Image%202026-12-04%20at%2011.11.46%20PM.jpeg)
+![Ultrasonic mini radar real-time working image](REAL%20TIME%20IMAGES%20(6).jpeg)
 
-[Watch the project demonstration video](WhatsApp%20Video%202026-12-04%20at%2011.11.44%20PM.mp4)
+
