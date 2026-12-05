@@ -1,75 +1,68 @@
-# Arduino UNO Mini Radar
+# Ultrasonic Mini Radar
 
-A simple scanning radar demonstration using an Arduino UNO, an HC-SR04 ultrasonic
-sensor, and an SG90-compatible servo motor. The Arduino rotates the sensor,
-measures distance, and sends angle/distance readings to a Processing sketch.
+An Arduino-based ultrasonic radar demonstration that scans the surrounding area with an HC-SR04 distance sensor mounted on a servo motor. The Arduino sends angle and distance measurements to a desktop Processing sketch for radar-style visualization.
 
-## Files
+## Project Overview
 
-- `mini_radar.ino` — Arduino UNO sketch
-- `radar_processing.pde` — Processing desktop radar display
-- `wiring_diagram.png` — Basic wiring reference
-- `components.txt` — Parts list
+- **Controller:** Arduino UNO
+- **Distance sensor:** HC-SR04 ultrasonic sensor
+- **Actuator:** Servo motor
+- **Visualization:** Processing (desktop application)
+- **Serial communication:** USB serial at 9600 baud
 
-## Components
+## Features
 
-See `components.txt`.
+- Servo-driven scan across the configured angular range.
+- Ultrasonic distance measurement at each scan position.
+- Serial transmission of angle and distance values.
+- Real-time radar-style visualization in Processing.
+- Detection display limited to the configured 200 cm range.
 
-## Wiring
+## Hardware Components
 
-| Module | Module pin | Arduino UNO |
+- Arduino UNO
+- HC-SR04 ultrasonic sensor
+- Servo motor (SG90-compatible)
+- Jumper wires
+- USB cable
+- Computer running Processing
+
+## Pin Connections
+
+| Component | Signal | Arduino UNO |
 |---|---|---|
 | HC-SR04 | VCC | 5V |
 | HC-SR04 | GND | GND |
 | HC-SR04 | TRIG | D10 |
 | HC-SR04 | ECHO | D11 |
-| Servo | Signal (orange/yellow) | D9 |
-| Servo | VCC (red) | 5V* |
-| Servo | GND (brown/black) | GND |
+| Servo | Signal | D9 |
+| Servo | VCC | 5V supply, subject to current requirements |
+| Servo | GND | GND |
 
-*For a small unloaded micro servo, the UNO 5V supply may work for a basic demo.
-If the board resets, the servo jitters, or the servo draws too much current,
-use a suitable regulated 5V supply for the servo. Connect that supply's GND
-to Arduino GND. Do not connect an external supply's 5V rail to the UNO 5V pin
-while the UNO is also USB-powered unless the power arrangement is designed
-for that. Check the servo's voltage/current requirements.
+Use a suitable regulated supply if the servo draws more current than the board can provide. Connect the external supply ground to Arduino GND. Avoid unsafe power-rail connections.
 
-## Arduino setup
+## Repository Files
+
+- `mini_radar.ino` — Arduino firmware for scanning and distance measurement.
+- `radar_processing.pde` — Processing sketch for radar visualization.
+- `components.txt` — component list.
+
+## Setup and Operation
 
 1. Open `mini_radar.ino` in Arduino IDE.
-2. Select **Arduino UNO** and the correct COM port.
-3. Upload the sketch.
-4. Close Arduino IDE Serial Monitor before starting Processing (the serial port
-   normally cannot be used by both programs at once).
+2. Select Arduino UNO and the correct serial port.
+3. Upload the firmware.
+4. Close Serial Monitor so Processing can access the serial port.
+5. Open `radar_processing.pde` in Processing.
+6. Select the correct serial port if required and run the sketch.
+7. Keep both programs configured for 9600 baud.
 
-## Processing setup
+The Arduino sends readings as `angle,distance`. A distance value of `-1` indicates that no echo was detected.
 
-1. Install Processing from its official website.
-2. Open `radar_processing.pde` in Processing.
-3. Connect the UNO by USB.
-4. Run the sketch.
-5. If the wrong serial port is selected, check the Processing console's
-   `Available serial ports` list and change `Serial.list()[0]` to the correct
-   index, then run again.
+## Implementation Notes
 
-Both sketches use **9600 baud**.
+The supplied README describes the recreated pin arrangement in the source. Verify the pin connections against the actual hardware before use, especially if the physical build used a different arrangement. The radar visualization is rendered on the connected computer, not on the Arduino itself.
 
-## How it works
+## Project Author
 
-The servo sweeps the HC-SR04 through 0° to 180°. At each step the Arduino
-triggers an ultrasonic measurement and sends one text line in the format
-`angle,distance`. Processing reads the serial data and plots the current
-measurement on a semicircular radar display.
-
-A distance of `-1` means no echo was detected. The display is limited to
-200 cm; readings beyond that are not plotted.
-
-## Important notes
-
-- This is a recreated, standard pin arrangement because the original project
-  files/pin map were lost. If your old build used different pins or a different
-  servo/sensor model, update the code and wiring to match the actual hardware.
-- Keep the sensor's 5V ECHO signal connected only as shown for the 5V Arduino
-  UNO. Do not copy this wiring directly to a 3.3V-only microcontroller.
-- The radar display runs on a computer using Processing; it is not displayed
-  on the Arduino itself.
+Karuppasamy Azhagar — Second-Year Electronics and Communication Engineering student.
